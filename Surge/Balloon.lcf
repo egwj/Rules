@@ -1,5 +1,5 @@
 # Loon
-# Date: 2026-12-02 12:45:41
+# Date: 2026-12-02 13:10:50
 # Author: @egwj
 
 [General]
@@ -176,6 +176,10 @@ https://raw.githubusercontent.com/egwj/Rules/master/Surge/RULE-SET/Streaming_UK.
 https://raw.githubusercontent.com/egwj/Rules/master/Surge/RULE-SET/Streaming_KR.list, policy=🇰🇷 Korea, tag=Streaming_KR, enabled=true
 # >> Streaming AU
 https://raw.githubusercontent.com/egwj/Rules/master/Surge/RULE-SET/Streaming_AU.list, policy=🇦🇺 Australia, tag=Streaming_AU, enabled=true
+# > YouTube
+https://raw.githubusercontent.com/egwj/Rules/master/Surge/RULE-SET/YouTube.list, policy=🖥 YouTube, tag=YouTube, enabled=true
+# > Spotify
+https://raw.githubusercontent.com/egwj/Rules/master/Surge/RULE-SET/Spotify.list, policy=🎵 Spotify, tag=Spotify, enabled=true
 # > Streaming
 https://raw.githubusercontent.com/egwj/Rules/master/Surge/RULE-SET/Streaming.list, policy=🎬 Streaming, tag=Streaming, enabled=true
 # > CNTV（适用于 iQIYI Intl,WeTV,Bilibili 等大陆在港台东南亚提供服务的流媒体服务）

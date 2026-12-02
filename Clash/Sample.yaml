@@ -1,5 +1,5 @@
 # Clash
-# Date: 2026-12-02 12:45:41
+# Date: 2026-12-02 13:10:50
 # Author: @egwj
 
 # 通用设置
@@ -718,6 +718,20 @@ rule-providers:
     url: https://testingcf.jsdelivr.net/gh/egwj/Rules@master/Clash/RuleSet/Streaming_AU.yaml
     interval: 86400
 
+  YouTube:
+    type: http
+    behavior: classical
+    path: ./Provider/RuleSet/YouTube.yaml
+    url: https://testingcf.jsdelivr.net/gh/egwj/Rules@master/Clash/RuleSet/YouTube.yaml
+    interval: 86400
+
+  Spotify:
+    type: http
+    behavior: classical
+    path: ./Provider/RuleSet/Spotify.yaml
+    url: https://testingcf.jsdelivr.net/gh/egwj/Rules@master/Clash/RuleSet/Spotify.yaml
+    interval: 86400
+
   Streaming:
     type: http
     behavior: classical
@@ -877,6 +891,12 @@ rules:
   - RULE-SET,Streaming_KR,🇰🇷 Korea
   # >> Streaming AU
   - RULE-SET,Streaming_AU,🇦🇺 Australia
+
+  # > YouTube
+  - RULE-SET,YouTube,🖥 YouTube
+
+  # > Spotify
+  - RULE-SET,Spotify,🎵 Spotify
 
   # > Streaming
   - RULE-SET,Streaming,🎬 Streaming
