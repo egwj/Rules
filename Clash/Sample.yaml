@@ -1,5 +1,5 @@
 # Clash
-# Date: 2026-07-12 02:05:16
+# Date: 2026-12-02 12:45:41
 # Author: @egwj
 
 # 通用设置
@@ -390,8 +390,9 @@ proxy-groups:
     proxies:
       - 🔘 DIRECT
       - 🔰 Proxy
-      - 🇵🇭 Philippines
+      - 🇨🇳 Taiwan
       - 🇭🇰 Hong Kong
+      - 🇵🇭 Philippines
 
   # Google
   # > YouTube

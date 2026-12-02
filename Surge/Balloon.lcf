@@ -1,5 +1,5 @@
 # Loon
-# Date: 2026-06-29 17:55:29
+# Date: 2026-12-02 12:45:41
 # Author: @egwj
 
 [General]
@@ -92,7 +92,7 @@ Sub-UN = NameRegex, FilterKey = "^(?=.+)(?!.*(?i)\b(USE(D)?|TOTAL|EXPIRE|RESET|P
 # > Apple Services
 🍎 Apple = select,🔘 DIRECT,🔰 Proxy,🇺🇸 America,🇯🇵 Japan,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple.png
 # Spotify
-🎵 Spotify = select,🔘 DIRECT,🔰 Proxy,🇵🇭 Philippines,🇭🇰 Hong Kong,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Spotify.png
+🎵 Spotify = select,🔘 DIRECT,🔰 Proxy,🇨🇳 Taiwan,🇭🇰 Hong Kong,🇵🇭 Philippines,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Spotify.png
 # Google
 # > YouTube
 🖥 YouTube = select,🔘 DIRECT,🔰 Proxy,🇺🇸 America,🇲🇴 Macau,img-url = https://raw.githubusercontent.com/HotKids/Rules/master/Quantumult/X/Images/Color/YouTube.png
