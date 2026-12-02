@@ -1,5 +1,5 @@
 # Loon
-# Date: 2026-12-02 13:10:50
+# Date: 2026-12-02 14:26:27
 # Author: @egwj
 
 [General]
@@ -81,7 +81,7 @@ Sub-UN = NameRegex, FilterKey = "^(?=.+)(?!.*(?i)\b(USE(D)?|TOTAL|EXPIRE|RESET|P
 
 [Proxy Group]
 # Proxy
-🔰 Proxy = select,🇭🇰 Hong Kong,🇨🇳 Taiwan,🇸🇬 Singapore,🇯🇵 Japan,🇺🇸 America,🇨🇦 Canada,🇬🇧 United Kingdom,🇩🇪 Germany,🇫🇷 France,🇮🇹 Italy,🇪🇸 Spain,🇵🇹 Portugal,🇳🇬 Nigeria,🇰🇷 Korea,🇲🇴 Macau,🇦🇺 Australia,🇵🇭 Philippines,🇲🇾 Malaysia,🇹🇭 Thailand,🇧🇷 Brazil,🇦🇷 Argentina,🇨🇱 Chile,🇺🇳 Server,🔘 DIRECT,img-url = https://raw.githubusercontent.com/HotKids/Rules/master/Quantumult/X/Images/Color/Outbound.png
+🔰 Proxy = select,🇭🇰 Hong Kong,🇨🇳 Taiwan,🇸🇬 Singapore,🇯🇵 Japan,🇺🇸 America,🇨🇦 Canada,🇬🇧 United Kingdom,🇩🇪 Germany,🇫🇷 France,🇮🇹 Italy,🇪🇸 Spain,🇵🇹 Portugal,🇳🇬 Nigeria,🇰🇷 Korea,🇲🇴 Macau,🇦🇺 Australia,🇵🇭 Philippines,🇧🇷 Brazil,🇺🇳 Server,🔘 DIRECT,img-url = https://raw.githubusercontent.com/HotKids/Rules/master/Quantumult/X/Images/Color/Outbound.png
 # Streaming Global
 🎬 Streaming = select,🔘 DIRECT,🔰 Proxy,🇭🇰 Hong Kong,🇨🇳 Taiwan,🇸🇬 Singapore,🇯🇵 Japan,🇺🇸 America,🇺🇳 Server,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Streaming.png
 # CNTV APAC
@@ -101,7 +101,7 @@ Sub-UN = NameRegex, FilterKey = "^(?=.+)(?!.*(?i)\b(USE(D)?|TOTAL|EXPIRE|RESET|P
 # AIGC
 🤖 AIGC = select,🔘 DIRECT,🔰 Proxy,🇺🇸 America,🇸🇬 Singapore,🇨🇳 Taiwan,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/ChatGPT.png
 # Crypto
-🪙 Crypto = select,🔘 DIRECT,🔰 Proxy,🇺🇸 America,🇩🇪 Germany,🇫🇷 France,🇵🇭 Philippines,🇳🇬 Nigeria,🇲🇾 Malaysia,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Cryptocurrency_3.png
+🪙 Crypto = select,🔘 DIRECT,🔰 Proxy,🇺🇸 America,🇩🇪 Germany,🇫🇷 France,🇵🇭 Philippines,🇳🇬 Nigeria,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Cryptocurrency_3.png
 # Finance
 💳 Credit = select,🔘 DIRECT,🔰 Proxy,🇺🇸 America,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/PayPal.png
 # Telegram

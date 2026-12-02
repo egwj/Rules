@@ -1,5 +1,5 @@
 # Clash
-# Date: 2026-12-02 13:10:50
+# Date: 2026-12-02 14:26:27
 # Author: @egwj
 
 # 通用设置
@@ -340,11 +340,7 @@ proxy-groups:
       - 🇲🇴 Macau
       - 🇦🇺 Australia
       - 🇵🇭 Philippines
-      - 🇲🇾 Malaysia
-      - 🇹🇭 Thailand
       - 🇧🇷 Brazil
-      - 🇦🇷 Argentina
-      - 🇨🇱 Chile
       - 🇺🇳 Server
       - 🔘 DIRECT
 
@@ -437,7 +433,6 @@ proxy-groups:
       - 🇫🇷 France
       - 🇵🇭 Philippines
       - 🇳🇬 Nigeria
-      - 🇲🇾 Malaysia
 
   # Finance
   - name: "💳 Credit"
