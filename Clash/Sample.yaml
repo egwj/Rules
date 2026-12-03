@@ -1,5 +1,5 @@
 # Clash
-# Date: 2026-12-03 11:19:46
+# Date: 2026-12-03 14:45:06
 # Author: @egwj
 
 # 通用设置
@@ -495,126 +495,126 @@ proxy-groups:
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Hong_Kong.png
     use:
       - Server
-    filter: '🇭🇰|HK|Hong Kong|香港'
+    filter: '(?i)(?:🇭🇰|Hong Kong|香港|(?:^|[^A-Z0-9])(?:HK|HKG)[0-9]*(?:$|[^A-Z0-9]))'
 
   - name: "🇨🇳 Taiwan"
     type: select
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Taiwan.png
     use:
       - Server
-    filter: '🇨🇳|🇹🇼|TW|Taiwan|台湾'
+    filter: '(?i)(?:🇨🇳|🇹🇼|Taiwan|台湾|(?:^|[^A-Z0-9])(?:TW|TWN)[0-9]*(?:$|[^A-Z0-9]))'
 
   - name: "🇸🇬 Singapore"
     type: select
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Singapore.png
     use:
       - Server
-    filter: '🇸🇬|SG|Singapore|新加坡'
+    filter: '(?i)(?:🇸🇬|Singapore|新加坡|(?:^|[^A-Z0-9])(?:SG|SGP)[0-9]*(?:$|[^A-Z0-9]))'
 
   - name: "🇯🇵 Japan"
     type: select
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Japan.png
     use:
       - Server
-    filter: '🇯🇵|JP|Japan|日本'
+    filter: '(?i)(?:🇯🇵|Japan|日本|(?:^|[^A-Z0-9])(?:JP|JPN)[0-9]*(?:$|[^A-Z0-9]))'
 
   - name: "🇺🇸 America"
     type: select
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/United_States.png
     use:
       - Server
-    filter: '🇺🇸|US|United States|美国'
+    filter: '(?i)(?:🇺🇸|United States|美国|(?:^|[^A-Z0-9])(?:US|USA)[0-9]*(?:$|[^A-Z0-9]))'
 
   - name: "🇨🇦 Canada"
     type: select
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Canada.png
     use:
       - Server
-    filter: '🇨🇦|CA|Canada|加拿大'
+    filter: '(?i)(?:🇨🇦|Canada|加拿大|(?:^|[^A-Z0-9])(?:CA)[0-9]*(?:$|[^A-Z0-9]))'
 
   - name: "🇬🇧 United Kingdom"
     type: select
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/United_Kingdom.png
     use:
       - Server
-    filter: '🇬🇧|UK|GB|United Kingdom|Britain|英国'
+    filter: '(?i)(?:🇬🇧|United Kingdom|Britain|英国|(?:^|[^A-Z0-9])(?:UK|GB)[0-9]*(?:$|[^A-Z0-9]))'
 
   - name: "🇩🇪 Germany"
     type: select
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Germany.png
     use:
       - Server
-    filter: '🇩🇪|DE|Germany|德国'
+    filter: '(?i)(?:🇩🇪|Germany|德国|(?:^|[^A-Z0-9])(?:DE)[0-9]*(?:$|[^A-Z0-9]))'
 
   - name: "🇫🇷 France"
     type: select
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/France.png
     use:
       - Server
-    filter: '🇫🇷|FR|France|法国'
+    filter: '(?i)(?:🇫🇷|France|法国|(?:^|[^A-Z0-9])(?:FR)[0-9]*(?:$|[^A-Z0-9]))'
 
   - name: "🇮🇹 Italy"
     type: select
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Europe_Map.png
     use:
       - Server
-    filter: '🇮🇹|IT|Italy|Italia|意大利'
+    filter: '(?i)(?:🇮🇹|Italy|Italia|意大利|(?:^|[^A-Z0-9])(?:IT)[0-9]*(?:$|[^A-Z0-9]))'
 
   - name: "🇪🇸 Spain"
     type: select
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Europe_Map.png
     use:
       - Server
-    filter: '🇪🇸|ES|Spain|西班牙'
+    filter: '(?i)(?:🇪🇸|Spain|西班牙|(?:^|[^A-Z0-9])(?:ES)[0-9]*(?:$|[^A-Z0-9]))'
 
   - name: "🇵🇹 Portugal"
     type: select
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Europe_Map.png
     use:
       - Server
-    filter: '🇵🇹|PT|Portugal|葡萄牙'
+    filter: '(?i)(?:🇵🇹|Portugal|葡萄牙|(?:^|[^A-Z0-9])(?:PT)[0-9]*(?:$|[^A-Z0-9]))'
 
   - name: "🇳🇬 Nigeria"
     type: select
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Africa_Map.png
     use:
       - Server
-    filter: '🇳🇬|NG|Nigeria|尼日利亚'
+    filter: '(?i)(?:🇳🇬|Nigeria|尼日利亚|(?:^|[^A-Z0-9])(?:NG)[0-9]*(?:$|[^A-Z0-9]))'
 
   - name: "🇰🇷 Korea"
     type: select
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Korea.png
     use:
       - Server
-    filter: '🇰🇷|KR|Korea|South Korea|Republic of Korea|韩国'
+    filter: '(?i)(?:🇰🇷|Korea|South Korea|Republic of Korea|韩国|(?:^|[^A-Z0-9])(?:KR)[0-9]*(?:$|[^A-Z0-9]))'
 
   - name: "🇦🇺 Australia"
     type: select
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Australia.png
     use:
       - Server
-    filter: '🇦🇺|AU|Australia|澳大利亚|澳洲'
+    filter: '(?i)(?:🇦🇺|Australia|澳大利亚|澳洲|(?:^|[^A-Z0-9])(?:AU)[0-9]*(?:$|[^A-Z0-9]))'
 
   - name: "🇲🇴 Macau"
     type: select
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Macao.png
     use:
       - Server
-    filter: '🇲🇴|MO|Macao|Macau|澳门'
+    filter: '(?i)(?:🇲🇴|Macao|Macau|澳门|(?:^|[^A-Z0-9])(?:MO)[0-9]*(?:$|[^A-Z0-9]))'
 
   - name: "🇵🇭 Philippines"
     type: select
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Philippines.png
     use:
       - Server
-    filter: '🇵🇭|PH|Philippines|菲律宾'
+    filter: '(?i)(?:🇵🇭|Philippines|菲律宾|(?:^|[^A-Z0-9])(?:PH)[0-9]*(?:$|[^A-Z0-9]))'
 
   - name: "🇧🇷 Brazil"
     type: select
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Brazil.png
     use:
       - Server
-    filter: '🇧🇷|BR|Brazil|Brasil|巴西'
+    filter: '(?i)(?:🇧🇷|Brazil|Brasil|巴西|(?:^|[^A-Z0-9])(?:BR)[0-9]*(?:$|[^A-Z0-9]))'
 
   # icon: https:
   # include-all: true
