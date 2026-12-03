@@ -1,5 +1,5 @@
 # Clash
-# Date: 2026-12-02 14:26:27
+# Date: 2026-12-03 11:19:46
 # Author: @egwj
 
 # 通用设置
@@ -361,7 +361,7 @@ proxy-groups:
   # CNTV APAC
   - name: "📺 CNTV"
     type: select
-    icon: https://testingcf.jsdelivr.net/gh/HotKids/Rules@master/Quantumult/X/Images/StreamingCN.png
+    icon: https://testingcf.jsdelivr.net/gh/HotKids/Rules@master/Quantumult/X/Images/Color/StreamingCN.png
     proxies:
       - 🔘 DIRECT
       - 🔰 Proxy
